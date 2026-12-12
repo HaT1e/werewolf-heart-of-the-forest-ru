@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+*.md text eol=lf
+*.txt text eol=lf
+*.ini text eol=lf
+*.cfg text eol=lf
+
+# Эти файлы читает игра, и в релизе у них CRLF (ru_ui.txt и BepInEx.cfg — смешанные).
+# Хранятся байт в байт, чтобы клон совпадал с проверенным релизом.
+BepInEx/plugins/WerewolfRU/*.txt -text
+BepInEx/plugins/WerewolfRU/fonts/*.txt -text
+BepInEx/config/BepInEx.cfg -text
+doorstop_config.ini -text
+
+*.dll binary
+*.ttf binary
+*.zip binary

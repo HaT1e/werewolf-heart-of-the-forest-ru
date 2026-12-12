@@ -1,0 +1,19 @@
+# Логи и кэш BepInEx
+BepInEx/LogOutput.log
+BepInEx/cache/
+*.log
+
+# Файлы, которые плагин пишет во время работы
+BepInEx/plugins/WerewolfRU/missing_ui.txt
+BepInEx/plugins/WerewolfRU/missing_story.txt
+
+# Архивы релизов
+*.zip
+
+# IDE и ОС
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

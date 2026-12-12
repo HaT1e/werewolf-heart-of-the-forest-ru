@@ -1,0 +1,492 @@
+# UI and system strings (English<TAB>Russian)
+New Game	Новая игра
+NEW GAME	НОВАЯ ИГРА
+Continue	Продолжить
+CONTINUE	ПРОДОЛЖИТЬ
+Resume	Продолжить
+Options	Настройки
+Credits	Авторы
+Quit	Выход
+Back	Назад
+Achievements	Достижения
+achievements	достижения
+controls	управление
+view controls	посмотреть управление
+character sheet	лист персонажа
+Character Sheet	Лист персонажа
+main menu	главное меню
+pause menu	меню паузы
+journal	журнал
+confirm	подтвердить
+back	назад
+quit	выход
+options	настройки
+Mute sound	Выключить звук
+Music in credits	Музыка в титрах
+ambient sounds volume	громкость окружения
+music volume	громкость музыки
+paragraph delay	задержка абзацев
+text delay	задержка текста
+visual quality	качество графики
+windowed mode	оконный режим
+high contrast mode	режим высокой контрастности
+show costs	показывать цену
+enable analytics	разрешить аналитику
+restore default settings	сбросить настройки
+Resolution	Разрешение
+Use accessible font	Доступный шрифт
+Your progress will be deleted. Are you sure?	Прогресс будет удалён. Вы уверены?
+Cloud save newer than local save has been found.	Найдено облачное сохранение новее локального.
+Don't Ask Again	Больше не спрашивать
+Not Now	Не сейчас
+Filter - press TAB and start typing	Фильтр — нажмите TAB и начните вводить
+Choose Your Form!	Выберите форму!
+Different Tales presents	Different Tales представляет
+Heart of the Forest	Сердце леса
+BUY FULL GAME	КУПИТЬ ПОЛНУЮ ВЕРСИЮ
+New stories available	Доступны новые истории
+How would you rate $PRODUCT_NAME?	Как вам $PRODUCT_NAME?
+Rate $PRODUCT_NAME	Оценить $PRODUCT_NAME
+Rate Now!	Оценить!
+Send Feedback	Отправить отзыв
+That's bad. Would you like to give us some feedback instead?	Жаль. Может, поделитесь впечатлениями?
+Awesome! Let's do it!	Отлично! Поехали!
+Privacy Consent	Согласие на обработку данных
+I consent	Согласен
+I do not consent	Не согласен
+Notification	Уведомление
+please wait	подождите
+You can regain <b>Willpower</b>, when you pursue the main quest.	Вы восстанавливаете <b>Волю</b>, продвигаясь по основному сюжету.
+Lower <b>Paragraph Delay</b> to shorten time between paragraphs.	Уменьшите <b>задержку абзацев</b>, чтобы текст появлялся быстрее.
+Lower <b>Text Delay</b> to display text faster.	Уменьшите <b>задержку текста</b>, чтобы символы появлялись быстрее.
+Lower <b>Visual Quality</b> if the game is lagging. It disables some of the visual effects, with no influence on the story.	Снизьте <b>качество графики</b>, если игра тормозит. Отключаются некоторые эффекты, на сюжет это не влияет.
+work in progress	в разработке
+not final quality	не финальное качество
+you have finished	вы закончили
+start the chapter	начать главу
+ver. 5.16	вер. 5.16
+Martine was looking for herself, successfully. She chose northern route.	Мартина успешно искала себя. Она выбрала северный путь.
+Info	Инфо
+Tutorial	Обучение
+Game Terms	Игровые понятия
+Locations	Места
+Characters	Персонажи
+Lore	Лор
+Tribes	Племена
+Glossary	Словарь
+Name	Имя
+Age	Возраст
+Profession	Занятие
+Student	Студентка
+Nationality	Гражданство
+American	Американка
+Breed	Порода
+Auspice	Ауспиция
+Rank	Ранг
+Tribe	Племя
+Pack	Стая
+New entry added	Добавлена запись
+Personality Assessment	Оценка личности
+Brave	Смелая
+Inspiring	Вдохновляющая
+Analytical	Аналитичная
+Spiritual	Духовная
+Cunning	Хитрая
+Renown	Известность
+Glory	Слава
+Honor	Честь
+Wisdom	Мудрость
+Mind & Body	Разум и тело
+Condition	Состояние
+Goal (mystery)	Цель (тайна)
+Goal (mission)	Цель (задание)
+Goal (identity)	Цель (суть)
+Relations	Отношения
+Family	Семья
+Mourning Wolf	Скорбящая Волчица
+Winter Weasel	Зимняя Ласка
+Puszcza	Пуща
+Police	Полиция
+Press	Пресса
+Rage	Ярость
+Willpower	Воля
+Health	Здоровье
+Impaired	Истощение
+Variant	Вариант
+Cost	Цена
+Effect	Эффект
+Moon phase	Фаза Луны
+Character sheet	Лист персонажа
+Journal	Журнал
+Switch to\nCharacter Sheet	Перейти к\nлисту персонажа
+If the text is hard to read, try to change the font. You can choose between <b>sans-serif</b> or <b>OpenDyslexic</b>.\n\n<b>This option is available only from Main Menu.</b>	Если текст читается тяжело, смените шрифт: <b>без засечек</b> или <b>OpenDyslexic</b>.\n\n<b>Настройка доступна только из главного меню.</b>
+<i>The Essential Gap Year</i>\nby Martine	<i>Год на себя</i>\nМартина
+Crinos	Кринос
+CRINOS	КРИНОС
+Morning	Утро
+Before dawn	Перед рассветом
+Day	День
+Afternoon	После полудня
+Evening	Вечер
+Late night	Поздняя ночь
+Impaired (Willpower)	Истощение (Воля)
+Impaired (Health)	Истощение (Здоровье)
+Impaired (Health & Willpower)	Истощение (Здоровье и Воля)
+Lupus	Люпус
+Hispo	Хиспо
+Glabro	Глабро
+Homid	Хомид
+Metis	Метис
+HINTFAM6	Подсказка
+HINTFAM8	Подсказка
+MISSIONFAIL	Задание провалено
+MISSIONSUCCESS	Задание выполнено
+PLACEHOLDER	Не указано
+Yes	Да
+No	Нет
+On	Вкл.
+Off	Выкл.
+on	вкл.
+off	выкл.
+OK	ОК
+move cursor	двигать курсор
+premonition	Предчувствие
+prologue	Пролог
+Prologue	Пролог
+New story: Purgatory	Новая история: Чистилище
+Maia Boroditch	Майя Бородич
+ver. 1.0 (R1/20.10.19/14:22)	вер. 1.0 (R1/20.10.19/14:22)
+Jun 1, [undefined]	1 июня, [не определено]
+INFO: Your Rage is high	INFO: Твоя Ярость высока
+INFO: Your Rage is balanced	INFO: Твоя Ярость в равновесии
+INFO: Your Rage is low	INFO: Твоя Ярость низка
+Your <size=150%><sprite tint=1 name=rage></size>Rage is high	Твоя <size=150%><sprite tint=1 name=rage></size>Ярость высока
+Your <size=150%><sprite tint=1 name=rage></size>Rage is balanced	Твоя <size=150%><sprite tint=1 name=rage></size>Ярость в равновесии
+Your <size=150%><sprite tint=1 name=rage></size>Rage is low	Твоя <size=150%><sprite tint=1 name=rage></size>Ярость низка
+INFO: Your <size=150%><sprite tint=1 name=rage></size>Rage is high	INFO: Твоя <size=150%><sprite tint=1 name=rage></size>Ярость высока
+INFO: Your <size=150%><sprite tint=1 name=rage></size>Rage is balanced	INFO: Твоя <size=150%><sprite tint=1 name=rage></size>Ярость в равновесии
+INFO: Your <size=150%><sprite tint=1 name=rage></size>Rage is low	INFO: Твоя <size=150%><sprite tint=1 name=rage></size>Ярость низка
+<lowercase></lowercase><font="CormorantGaramond-MediumItalic SDF"><size=75%>New story: Purgatory</font>	<lowercase></lowercase><font="CormorantGaramond-MediumItalic SDF"><size=75%>Новая история: Чистилище</font>
+    So, you’re the<b> critical and analytical </b>type?\n    That’s OK. There’s no right path here, just your<b> decisions</b> </b>and their<b> consequences</b>.	    Значит, ты из<b> критичных и аналитичных </b>типа?\n    Всё в порядке. Здесь нет правильного пути, только твои<b> решения</b> </b>и их<b> последствия</b>.
+@story:rage=1 Well… I prefer to think before I act.	@story:rage=1 Ну… я предпочитаю сначала подумать, а потом действовать.
+@story:rage=3 I’m OK with anger when it’s useful.	@story:rage=3 Я не против злости, когда она полезна.
+@story:rage=5 Great! I’m always angry!	@story:rage=5 Отлично! Я всегда злюсь!
+    So, you’re the<b> critical and analytical </b>type?\n    That’s OK. There’s no right path here, just your<b> decisions</b> </b>and their<b> consequences</b>.	    Значит, ты из<b> критичных и аналитичных </b>типа?\n    Всё в порядке. Здесь нет правильного пути, только твои<b> решения</b> </b>и их<b> последствия</b>.
+STYLE TUTORIAL: So, you’re the <b>critical and analytical</b> type?$LINEBREAK$$INDENT$That’s OK. There’s no right path here, just your <b>decisions</b></b> and their <b>consequences</b>.\n	STYLE TUTORIAL: Значит, ты из <b>критичных и аналитичных</b> типа?$LINEBREAK$$INDENT$Всё в порядке. Здесь нет правильного пути, только твои <b>решения</b></b> и их <b>последствия</b>.\n
+NEW	НОВОЕ
+Better Quality	Лучшее качество
+Disabled	Отключено
+Switch to\nJournal	Перейти к\nжурналу
+<b>Name</b>: ???	<b>Имя</b>: ???
+<i>Heart of the Forest</i>\nby Maia Boroditch	<i>Сердце леса</i>\nавтор: Майя Бородич
+<size=150%><sprite tint=1 name=rage></size>high >>>	<size=150%><sprite tint=1 name=rage></size>ВЫСОКАЯ >>>
+    Then they<b> bunch up and fly </b>toward me like an arrow. Rushing down, they’re soon upon me, but just before the spear of light pierces my breast, they disappear and the<b> dark of the night returns</b>.	    Тогда они<b> сбиваются в стаю и летят </b>на меня, как стрела. Они устремляются вниз и вот-вот настигнут меня, но, прежде чем копьё света пронзит мою грудь, они исчезают, и<b> тьма ночи возвращается</b>.
+    So, you’re the<b> inspired warrior </b>type?\n    That’s OK. There’s no right path here, just your<b> decisions</b> </b>and their<b> consequences</b>.	    Значит, ты из<b> вдохновлённых воительниц </b>типа?\n    Всё в порядке. Здесь нет правильного пути, только твои<b> решения</b> </b>и их<b> последствия</b>.
+    So, you’re the<b> observant and cunning </b>type?\n    That’s OK. There’s no right path here, just your<b> decisions</b> </b>and their<b> consequences</b>.	    Значит, ты из<b> наблюдательных и хитрых </b>типа?\n    Всё в порядке. Здесь нет правильного пути, только твои<b> решения</b> </b>и их<b> последствия</b>.
+balanced	РАВНОВЕСИЕ
+BALANCED	РАВНОВЕСИЕ
+«BALANCED»	«РАВНОВЕСИЕ»
+high	ВЫСОКАЯ
+HIGH	ВЫСОКАЯ
+«HIGH»	«ВЫСОКАЯ»
+medium	СРЕДНЯЯ
+MEDIUM	СРЕДНЯЯ
+«MEDIUM»	«СРЕДНЯЯ»
+low	НИЗКАЯ
+LOW	НИЗКАЯ
+«LOW»	«НИЗКАЯ»
+zero	НА НУЛЕ
+ZERO	НА НУЛЕ
+«ZERO»	«НА НУЛЕ»
+chapter	глава
+CHAPTER	ГЛАВА
+chapter 1	ГЛАВА 1
+CHAPTER 1	ГЛАВА 1
+arrival	прибытие
+Arrival	Прибытие
+ARRIVAL	ПРИБЫТИЕ
+Loading...	Загрузка...
+Please wait	Подождите
+continue	продолжить
+Cancel	Отмена
+unity analytics personal data management	управление персональными данными Unity Analytics
+Hajn	Хайнувка
+Zuzanna Kowalska	Зузанна Ковальска
+Photo: John Smith | CC BY	Фото: John Smith | CC BY
+<b>Use local save</b>	<b>Использовать локальное сохранение</b>
+<b>Use cloud save (newer)</b>	<b>Использовать облачное сохранение (новее)</b>
+Use local save	Использовать локальное сохранение
+Use cloud save (newer)	Использовать облачное сохранение (новее)
+Progress	Прогресс
+Progress:	Прогресс:
+Switch to\\nCharacter Sheet	Перейти к\nлисту персонажа
+Switch to\\nJournal	Перейти к\nжурналу
+Normal	Обычное
+Highlighted	Выделено
+Pressed	Нажато
+Selected	Выбрано
+Complete	Завершено
+Switch	Переключить
+Universal Viewer	Универсальный просмотрщик
+Desktop High	Высокое качество (ПК)
+Desktop Low	Низкое качество (ПК)
+Scene: xxx.yyy	Сцена: xxx.yyy
+normal	обычное
+highlighted	выделено
+pressed	нажато
+selected	выбрано
+default	по умолчанию
+disabled	отключено
+pause	пауза
+date	дата
+hide	скрыть
+Hide	Скрыть
+location	местоположение
+human	человек
+werewolf	оборотень
+rage	Ярость
+health	Здоровье
+willpower	Воля
+moonphase	Фаза Луны
+header	заголовок
+tutorial	обучение
+story choice group	группа вариантов сюжета
+horizontal choice group	горизонтальная группа вариантов
+tutorial text	текст обучения
+@story:willpower=-1 “What happened?” Overcoming the urge to push her away was hard.	@story:willpower=-1 «Что случилось?» Подавить желание оттолкнуть её было трудно.
+# Credits screen
+HEADER: Our Pack	HEADER: Наша стая
+Jacek Brzeziński – direction & programming	Jacek Brzeziński – режиссура и программирование
+Artur Ganszyniec – creative direction & writing	Artur Ganszyniec – творческое руководство и сценарий
+Ireneusz Konior – illustration	Ireneusz Konior – иллюстрации
+Jarosław Krawczyk – art direction	Jarosław Krawczyk – арт-директор
+Piotr Kubiński – production	Piotr Kubiński – продюсирование
+Rafał Kucharczuk – illustration	Rafał Kucharczuk – иллюстрации
+Monika Lipińska – illustration	Monika Lipińska – иллюстрации
+Marta Malinowska – writing	Marta Malinowska – сценарий
+Przemysław Moszczyński – sound design	Przemysław Moszczyński – звуковой дизайн
+Łukasz Nowacki – illustration	Łukasz Nowacki – иллюстрации
+Chris Panas-Galloway – editing	Chris Panas-Galloway – редактура
+Magdalena Pankiewicz – illustration	Magdalena Pankiewicz – иллюстрации
+Robert Purzycki – music	Robert Purzycki – музыка
+Jakub Radkowski – business development	Jakub Radkowski – развитие бизнеса
+Joanna Wołyńska-Ganszyniec – writing	Joanna Wołyńska-Ganszyniec – сценарий
+Waldemar Zdziebko – illustration	Waldemar Zdziebko – иллюстрации
+Marta Ziółkowska – programming & art	Marta Ziółkowska – программирование и графика
+News: <b>http://differenttales.com</b>	Новости: <b>http://differenttales.com</b>
+Rogi Clush – music & lyrics	Rogi Clush – музыка и текст
+Michał Pepol – cello	Michał Pepol – виолончель
+Marcin Bociński – mastering	Marcin Bociński – мастеринг
+Nadezhda Irdorath – lyrics, music, vocal, piano	Nadezhda Irdorath – текст, музыка, вокал, фортепиано
+Vladimir Irdorath – vocal, didgeridoo	Vladimir Irdorath – вокал, диджериду
+Aliaksej Palauchenia – drums, percussion	Aliaksej Palauchenia – ударные, перкуссия
+Aliaksandra Aleksiuk – cello	Aliaksandra Aleksiuk – виолончель
+Aliaksandr Mikhaliou – guitar	Aliaksandr Mikhaliou – гитара
+<b>Co-publishing, marketing and PR</b>	<b>Соиздание, маркетинг и PR</b>
+Jakub Radkowski – Co-Founder & CEO	Jakub Radkowski – соучредитель и CEO
+Katarzyna Zięba – Group CFO	Katarzyna Zięba – финансовый директор группы
+Robert Purzycki – Co-Founder & Chief Creative Officer	Robert Purzycki – соучредитель и главный креативный директор
+Adam Magdziak – Community & Marketing Manager	Adam Magdziak – менеджер по сообществу и маркетингу
+Konrad Wałkuski – Comms Manager	Konrad Wałkuski – менеджер по коммуникациям
+Marcjanna Lipińska – Bizdev Manager	Marcjanna Lipińska – менеджер по развитию бизнеса
+Maksym Sapetto – Publishing Producer	Maksym Sapetto – издательский продюсер
+Krzysztof Masternak – Digital Marketing Manager	Krzysztof Masternak – менеджер по цифровому маркетингу
+Dawid Nowok – Graphic Designer	Dawid Nowok – графический дизайнер
+Michał Puczyński – Social Media Manager	Michał Puczyński – менеджер соцсетей
+Krzysztof Czulec – Operations Officer	Krzysztof Czulec – операционный директор
+Piotr Słowik – Head of Walkabout Lab	Piotr Słowik – руководитель Walkabout Lab
+Beata Kozioł – HR Business Partner	Beata Kozioł – HR-бизнес-партнёр
+Izabela Draga-Jaworska – Financial Controller	Izabela Draga-Jaworska – финансовый контролёр
+Lidia Piórczyńska – Junior Financial Specialist	Lidia Piórczyńska – младший финансовый специалист
+<b>Quality Assurance</b>	<b>Контроль качества</b>
+Bartosz Lewandowski – Founder & CEO	Bartosz Lewandowski – основатель и CEO
+Dominika Szulc-Lewandowska – Vice-President	Dominika Szulc-Lewandowska – вице-президент
+Julian Klag – Head of QA	Julian Klag – руководитель QA
+Kamil Pajkowski – QA Lead	Kamil Pajkowski – ведущий QA
+Barbara Granops – Tester	Barbara Granops – тестировщик
+HEADER: World of Darkness Brand Team	HEADER: Бренд-команда World of Darkness
+Brand Manager – Sean Greaney	бренд-менеджер – Sean Greaney
+Brand Creative Lead – Justin Achilli	креативный лид бренда – Justin Achilli
+Brand Art Director – Tomas Arfert	арт-директор бренда – Tomas Arfert
+Brand Editor – Karim Muammar	редактор бренда – Karim Muammar
+Brand Community Developer – Martyna “Outstar” Zych	разработчик сообщества бренда – Martyna “Outstar” Zych
+Brand Marketing Manager – Jason Carl	бренд-маркетолог – Jason Carl
+HEADER: Paradox Licensing	HEADER: Лицензирование Paradox
+Business Developer - Daniel Grigorov	бизнес-девелопер - Daniel Grigorov
+HEADER: Legal	HEADER: Правовая информация
+<b>Heart of the Forest</b> has been made in the wonderful Unity Engine. Copyright © Unity Technologies.	<b>Heart of the Forest</b> создана на замечательном движке Unity. Copyright © Unity Technologies.
+<b>Heart of the Forest</b> has been written in Ink. Copyright © 2017 inkle Ltd.	<b>Heart of the Forest</b> написана на Ink. Copyright © 2017 inkle Ltd.
+Back to main menu	Вернуться в главное меню
+Piotr Gnyp –  Head of BizDev & Marketing for HotF	Piotr Gnyp –  руководитель развития бизнеса и маркетинга HotF
+<b>Werewolf: The Apocalypse – Heart of the Forest</b> has been designed and developed by <b>Different Tales</b>.	<b>Werewolf: The Apocalypse – Heart of the Forest</b> разработана студией <b>Different Tales</b>.
+<b>Paradox Interactive</b>, <b>Werewolf: The Apocalypse®</b> – copyright © 2020 Paradox Interactive AB (publ). All rights reserved.	<b>Paradox Interactive</b>, <b>Werewolf: The Apocalypse®</b> – авторские права © 2020 Paradox Interactive AB (publ). Все права защищены.
+Our Pack	Наша стая
+Legal	Правовая информация
+Paradox Licensing	Лицензирование Paradox
+World of Darkness Brand Team	Бренд-команда World of Darkness
+<sprite name="crest"> Białowieża	<sprite name="crest"> Бяловежа
+Białowieża Town	Город Бяловежа
+Białowieża	Бяловежа
+Forest	Лес
+Białowieża Forest	Беловежская пуща
+Białowieża village	Деревня Бяловежа
+Town	Город
+Village	Деревня
+The Forest	Лес
+The Village	Деревня
+Puszcza Białowieska	Беловежская пуща
+Budy	Буди
+Czerlonka	Черлонка
+Hajnówka	Хайнувка
+Pogorzelce	Погоржельце
+Teremiski	Теремиски
+Barrows	Древние могилы
+Wolves' Den	Логово волков
+Wolves Den	Логово волков
+Place of Power	Место силы
+Grudki	Грудки
+Jagiełonki	Ягелонки
+Jagielonki	Ягелонки
+Chapter 1	ГЛАВА 1
+Chapter 2	ГЛАВА 2
+Chapter 3	ГЛАВА 3
+Chapter 4	ГЛАВА 4
+Chapter 5	ГЛАВА 5
+Chapter 6	ГЛАВА 6
+Logging	ВЫРУБКА
+Standoff	ПРОТИВОСТОЯНИЕ
+Lost in Woods	ЗАБЛУДИВШАЯСЯ В ЛЕСУ
+The Plan	ПЛАН
+The Storm	БУРЯ
+<b><link=anya>Anya</link></b>: Hostile	<b><link=anya>Аня</link></b>: Враждебность
+<b><link=anya>Anya</link></b>: hostile	<b><link=anya>Аня</link></b>: враждебность
+<b><link=anya>Anya</link></b>: Unfriendly	<b><link=anya>Аня</link></b>: Недружелюбие
+<b><link=anya>Anya</link></b>: unfriendly	<b><link=anya>Аня</link></b>: недружелюбие
+<b><link=anya>Anya</link></b>: Cautious	<b><link=anya>Аня</link></b>: Осторожность
+<b><link=anya>Anya</link></b>: cautious	<b><link=anya>Аня</link></b>: осторожность
+<b><link=anya>Anya</link></b>: Neutral	<b><link=anya>Аня</link></b>: Нейтралитет
+<b><link=anya>Anya</link></b>: neutral	<b><link=anya>Аня</link></b>: нейтралитет
+<b><link=anya>Anya</link></b>: Sympathetic	<b><link=anya>Аня</link></b>: Благосклонность
+<b><link=anya>Anya</link></b>: sympathetic	<b><link=anya>Аня</link></b>: благосклонность
+<b><link=anya>Anya</link></b>: Friendly	<b><link=anya>Аня</link></b>: Дружелюбие
+<b><link=anya>Anya</link></b>: friendly	<b><link=anya>Аня</link></b>: дружелюбие
+<b><link=anya>Anya</link></b>: Loyal	<b><link=anya>Аня</link></b>: Верность
+<b><link=anya>Anya</link></b>: loyal	<b><link=anya>Аня</link></b>: верность
+<b><link=bartek>Bartek</link></b>: Hostile	<b><link=bartek>Бартек</link></b>: Враждебность
+<b><link=bartek>Bartek</link></b>: hostile	<b><link=bartek>Бартек</link></b>: враждебность
+<b><link=bartek>Bartek</link></b>: Unfriendly	<b><link=bartek>Бартек</link></b>: Недружелюбие
+<b><link=bartek>Bartek</link></b>: unfriendly	<b><link=bartek>Бартек</link></b>: недружелюбие
+<b><link=bartek>Bartek</link></b>: Cautious	<b><link=bartek>Бартек</link></b>: Осторожность
+<b><link=bartek>Bartek</link></b>: cautious	<b><link=bartek>Бартек</link></b>: осторожность
+<b><link=bartek>Bartek</link></b>: Neutral	<b><link=bartek>Бартек</link></b>: Нейтралитет
+<b><link=bartek>Bartek</link></b>: neutral	<b><link=bartek>Бартек</link></b>: нейтралитет
+<b><link=bartek>Bartek</link></b>: Sympathetic	<b><link=bartek>Бартек</link></b>: Благосклонность
+<b><link=bartek>Bartek</link></b>: sympathetic	<b><link=bartek>Бартек</link></b>: благосклонность
+<b><link=bartek>Bartek</link></b>: Friendly	<b><link=bartek>Бартек</link></b>: Дружелюбие
+<b><link=bartek>Bartek</link></b>: friendly	<b><link=bartek>Бартек</link></b>: дружелюбие
+<b><link=bartek>Bartek</link></b>: Loyal	<b><link=bartek>Бартек</link></b>: Верность
+<b><link=bartek>Bartek</link></b>: loyal	<b><link=bartek>Бартек</link></b>: верность
+<b><link=daniel>Daniel</link></b>: Hostile	<b><link=daniel>Дэниел</link></b>: Враждебность
+<b><link=daniel>Daniel</link></b>: hostile	<b><link=daniel>Дэниел</link></b>: враждебность
+<b><link=daniel>Daniel</link></b>: Unfriendly	<b><link=daniel>Дэниел</link></b>: Недружелюбие
+<b><link=daniel>Daniel</link></b>: unfriendly	<b><link=daniel>Дэниел</link></b>: недружелюбие
+<b><link=daniel>Daniel</link></b>: Cautious	<b><link=daniel>Дэниел</link></b>: Осторожность
+<b><link=daniel>Daniel</link></b>: cautious	<b><link=daniel>Дэниел</link></b>: осторожность
+<b><link=daniel>Daniel</link></b>: Neutral	<b><link=daniel>Дэниел</link></b>: Нейтралитет
+<b><link=daniel>Daniel</link></b>: neutral	<b><link=daniel>Дэниел</link></b>: нейтралитет
+<b><link=daniel>Daniel</link></b>: Sympathetic	<b><link=daniel>Дэниел</link></b>: Благосклонность
+<b><link=daniel>Daniel</link></b>: sympathetic	<b><link=daniel>Дэниел</link></b>: благосклонность
+<b><link=daniel>Daniel</link></b>: Friendly	<b><link=daniel>Дэниел</link></b>: Дружелюбие
+<b><link=daniel>Daniel</link></b>: friendly	<b><link=daniel>Дэниел</link></b>: дружелюбие
+<b><link=daniel>Daniel</link></b>: Loyal	<b><link=daniel>Дэниел</link></b>: Верность
+<b><link=daniel>Daniel</link></b>: loyal	<b><link=daniel>Дэниел</link></b>: верность
+<b><link=kim>Kim</link></b>: Hostile	<b><link=kim>Ким</link></b>: Враждебность
+<b><link=kim>Kim</link></b>: hostile	<b><link=kim>Ким</link></b>: враждебность
+<b><link=kim>Kim</link></b>: Unfriendly	<b><link=kim>Ким</link></b>: Недружелюбие
+<b><link=kim>Kim</link></b>: unfriendly	<b><link=kim>Ким</link></b>: недружелюбие
+<b><link=kim>Kim</link></b>: Cautious	<b><link=kim>Ким</link></b>: Осторожность
+<b><link=kim>Kim</link></b>: cautious	<b><link=kim>Ким</link></b>: осторожность
+<b><link=kim>Kim</link></b>: Neutral	<b><link=kim>Ким</link></b>: Нейтралитет
+<b><link=kim>Kim</link></b>: neutral	<b><link=kim>Ким</link></b>: нейтралитет
+<b><link=kim>Kim</link></b>: Sympathetic	<b><link=kim>Ким</link></b>: Благосклонность
+<b><link=kim>Kim</link></b>: sympathetic	<b><link=kim>Ким</link></b>: благосклонность
+<b><link=kim>Kim</link></b>: Friendly	<b><link=kim>Ким</link></b>: Дружелюбие
+<b><link=kim>Kim</link></b>: friendly	<b><link=kim>Ким</link></b>: дружелюбие
+<b><link=kim>Kim</link></b>: Loyal	<b><link=kim>Ким</link></b>: Верность
+<b><link=kim>Kim</link></b>: loyal	<b><link=kim>Ким</link></b>: верность
+<b><link=kornel>Kornel</link></b>: Hostile	<b><link=kornel>Корнел</link></b>: Враждебность
+<b><link=kornel>Kornel</link></b>: hostile	<b><link=kornel>Корнел</link></b>: враждебность
+<b><link=kornel>Kornel</link></b>: Unfriendly	<b><link=kornel>Корнел</link></b>: Недружелюбие
+<b><link=kornel>Kornel</link></b>: unfriendly	<b><link=kornel>Корнел</link></b>: недружелюбие
+<b><link=kornel>Kornel</link></b>: Cautious	<b><link=kornel>Корнел</link></b>: Осторожность
+<b><link=kornel>Kornel</link></b>: cautious	<b><link=kornel>Корнел</link></b>: осторожность
+<b><link=kornel>Kornel</link></b>: Neutral	<b><link=kornel>Корнел</link></b>: Нейтралитет
+<b><link=kornel>Kornel</link></b>: neutral	<b><link=kornel>Корнел</link></b>: нейтралитет
+<b><link=kornel>Kornel</link></b>: Sympathetic	<b><link=kornel>Корнел</link></b>: Благосклонность
+<b><link=kornel>Kornel</link></b>: sympathetic	<b><link=kornel>Корнел</link></b>: благосклонность
+<b><link=kornel>Kornel</link></b>: Friendly	<b><link=kornel>Корнел</link></b>: Дружелюбие
+<b><link=kornel>Kornel</link></b>: friendly	<b><link=kornel>Корнел</link></b>: дружелюбие
+<b><link=kornel>Kornel</link></b>: Loyal	<b><link=kornel>Корнел</link></b>: Верность
+<b><link=kornel>Kornel</link></b>: loyal	<b><link=kornel>Корнел</link></b>: верность
+<b><link=lisa>Lisa</link></b>: Hostile	<b><link=lisa>Лиза</link></b>: Враждебность
+<b><link=lisa>Lisa</link></b>: hostile	<b><link=lisa>Лиза</link></b>: враждебность
+<b><link=lisa>Lisa</link></b>: Unfriendly	<b><link=lisa>Лиза</link></b>: Недружелюбие
+<b><link=lisa>Lisa</link></b>: unfriendly	<b><link=lisa>Лиза</link></b>: недружелюбие
+<b><link=lisa>Lisa</link></b>: Cautious	<b><link=lisa>Лиза</link></b>: Осторожность
+<b><link=lisa>Lisa</link></b>: cautious	<b><link=lisa>Лиза</link></b>: осторожность
+<b><link=lisa>Lisa</link></b>: Neutral	<b><link=lisa>Лиза</link></b>: Нейтралитет
+<b><link=lisa>Lisa</link></b>: neutral	<b><link=lisa>Лиза</link></b>: нейтралитет
+<b><link=lisa>Lisa</link></b>: Sympathetic	<b><link=lisa>Лиза</link></b>: Благосклонность
+<b><link=lisa>Lisa</link></b>: sympathetic	<b><link=lisa>Лиза</link></b>: благосклонность
+<b><link=lisa>Lisa</link></b>: Friendly	<b><link=lisa>Лиза</link></b>: Дружелюбие
+<b><link=lisa>Lisa</link></b>: friendly	<b><link=lisa>Лиза</link></b>: дружелюбие
+<b><link=lisa>Lisa</link></b>: Loyal	<b><link=lisa>Лиза</link></b>: Верность
+<b><link=lisa>Lisa</link></b>: loyal	<b><link=lisa>Лиза</link></b>: верность
+<b><link=maia>Maia</link></b>: Hostile	<b><link=maia>Майя</link></b>: Враждебность
+<b><link=maia>Maia</link></b>: hostile	<b><link=maia>Майя</link></b>: враждебность
+<b><link=maia>Maia</link></b>: Unfriendly	<b><link=maia>Майя</link></b>: Недружелюбие
+<b><link=maia>Maia</link></b>: unfriendly	<b><link=maia>Майя</link></b>: недружелюбие
+<b><link=maia>Maia</link></b>: Cautious	<b><link=maia>Майя</link></b>: Осторожность
+<b><link=maia>Maia</link></b>: cautious	<b><link=maia>Майя</link></b>: осторожность
+<b><link=maia>Maia</link></b>: Neutral	<b><link=maia>Майя</link></b>: Нейтралитет
+<b><link=maia>Maia</link></b>: neutral	<b><link=maia>Майя</link></b>: нейтралитет
+<b><link=maia>Maia</link></b>: Sympathetic	<b><link=maia>Майя</link></b>: Благосклонность
+<b><link=maia>Maia</link></b>: sympathetic	<b><link=maia>Майя</link></b>: благосклонность
+<b><link=maia>Maia</link></b>: Friendly	<b><link=maia>Майя</link></b>: Дружелюбие
+<b><link=maia>Maia</link></b>: friendly	<b><link=maia>Майя</link></b>: дружелюбие
+<b><link=maia>Maia</link></b>: Loyal	<b><link=maia>Майя</link></b>: Верность
+<b><link=maia>Maia</link></b>: loyal	<b><link=maia>Майя</link></b>: верность
+<b><link=olga>Olga</link></b>: Hostile	<b><link=olga>Ольга</link></b>: Враждебность
+<b><link=olga>Olga</link></b>: hostile	<b><link=olga>Ольга</link></b>: враждебность
+<b><link=olga>Olga</link></b>: Unfriendly	<b><link=olga>Ольга</link></b>: Недружелюбие
+<b><link=olga>Olga</link></b>: unfriendly	<b><link=olga>Ольга</link></b>: недружелюбие
+<b><link=olga>Olga</link></b>: Cautious	<b><link=olga>Ольга</link></b>: Осторожность
+<b><link=olga>Olga</link></b>: cautious	<b><link=olga>Ольга</link></b>: осторожность
+<b><link=olga>Olga</link></b>: Neutral	<b><link=olga>Ольга</link></b>: Нейтралитет
+<b><link=olga>Olga</link></b>: neutral	<b><link=olga>Ольга</link></b>: нейтралитет
+<b><link=olga>Olga</link></b>: Sympathetic	<b><link=olga>Ольга</link></b>: Благосклонность
+<b><link=olga>Olga</link></b>: sympathetic	<b><link=olga>Ольга</link></b>: благосклонность
+<b><link=olga>Olga</link></b>: Friendly	<b><link=olga>Ольга</link></b>: Дружелюбие
+<b><link=olga>Olga</link></b>: friendly	<b><link=olga>Ольга</link></b>: дружелюбие
+<b><link=olga>Olga</link></b>: Loyal	<b><link=olga>Ольга</link></b>: Верность
+<b><link=olga>Olga</link></b>: loyal	<b><link=olga>Ольга</link></b>: верность
+<b><link=pat>Pat</link></b>: Hostile	<b><link=pat>Пэт</link></b>: Враждебность
+<b><link=pat>Pat</link></b>: hostile	<b><link=pat>Пэт</link></b>: враждебность
+<b><link=pat>Pat</link></b>: Unfriendly	<b><link=pat>Пэт</link></b>: Недружелюбие
+<b><link=pat>Pat</link></b>: unfriendly	<b><link=pat>Пэт</link></b>: недружелюбие
+<b><link=pat>Pat</link></b>: Cautious	<b><link=pat>Пэт</link></b>: Осторожность
+<b><link=pat>Pat</link></b>: cautious	<b><link=pat>Пэт</link></b>: осторожность
+<b><link=pat>Pat</link></b>: Neutral	<b><link=pat>Пэт</link></b>: Нейтралитет
+<b><link=pat>Pat</link></b>: neutral	<b><link=pat>Пэт</link></b>: нейтралитет
+<b><link=pat>Pat</link></b>: Sympathetic	<b><link=pat>Пэт</link></b>: Благосклонность
+<b><link=pat>Pat</link></b>: sympathetic	<b><link=pat>Пэт</link></b>: благосклонность
+<b><link=pat>Pat</link></b>: Friendly	<b><link=pat>Пэт</link></b>: Дружелюбие
+<b><link=pat>Pat</link></b>: friendly	<b><link=pat>Пэт</link></b>: дружелюбие
+<b><link=pat>Pat</link></b>: Loyal	<b><link=pat>Пэт</link></b>: Верность
+<b><link=pat>Pat</link></b>: loyal	<b><link=pat>Пэт</link></b>: верность
+# титульные экраны эпилога
+epilogue	Эпилог
+all is lost	Всё потеряно
+drums of war	Барабаны войны
+quiet before the storm	Тишина перед бурей
+the new hope	Новая надежда

@@ -1,0 +1,25 @@
+# Regex templates (pattern<TAB>replacement)
+^Jun ([0-9]{1,2}), Before dawn$	$1 июня, перед рассветом
+^Jun ([0-9]{1,2}), Morning$	$1 июня, утро
+^Jun ([0-9]{1,2}), Day$	$1 июня, день
+^Jun ([0-9]{1,2}), Afternoon$	$1 июня, после полудня
+^Jun ([0-9]{1,2}), Evening$	$1 июня, вечер
+^Jun ([0-9]{1,2}), Late night$	$1 июня, поздняя ночь
+^<b>Name</b>	<b>Имя</b>
+^Name:	Имя:
+^<b>Condition</b>	<b>Состояние</b>
+^Condition:	Состояние:
+<b>Brave</b>	<b>Смелая</b>
+<b>Inspiring</b>	<b>Вдохновляющая</b>
+<b>Analytical</b>	<b>Аналитичная</b>
+<b>Spiritual</b>	<b>Духовная</b>
+<b>Cunning</b>	<b>Хитрая</b>
+^«HIGH»$	«ВЫСОКАЯ»
+^HIGH$	ВЫСОКАЯ
+^«MEDIUM»$	«СРЕДНЯЯ»
+^MEDIUM$	СРЕДНЯЯ
+^«LOW»$	«НИЗКАЯ»
+^LOW$	НИЗКАЯ
+(<b>Вдохновляющая</b>: )\t	$1
+(<b>Аналитичная</b>: )\t	$1
+(?i)^chapter ([0-9]+)$	ГЛАВА $1
